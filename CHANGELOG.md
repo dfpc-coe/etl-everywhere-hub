@@ -10,12 +10,16 @@
 
 ## Version History
 
+### Pending Release
+
+### v1.17.0 - 2026-12-25
+
+- :arrow_up: Update `@tak-ps/node-safeurl` to v1.11.0 - guards the connect address against DNS rebinding and drops credential headers on a cross-origin redirect
+- :rocket: Pass the tag name to the release workflow through the environment & add a `.dockerignore`
+
 ### v1.16.0
 
 - :arrow_up: Update Core Dependencies
-
-### Pending Release
-
 - :arrow_up: Update `@tak-ps/etl` to 11.x - Output schemas are published as named schemas, as required by CloudTAK v14
 - :arrow_up: Migrate to TS7 for blazing build times
 - :arrow_up: Migrate off ESLint onto OXLint for blazing lint times
